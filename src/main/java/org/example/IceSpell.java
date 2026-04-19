@@ -19,6 +19,15 @@ public class IceSpell extends Spell {
     }
 
     @Override
+    public void cast(String target) {
+        if (slowEffect) {
+            System.out.println("Umiejętność : " + name + " spowalnia " + target);
+        } else {
+            System.out.println("Umiejętność : " + name + " nie spowalnia " + target);
+        }
+    }
+
+    @Override
     public String toString() {
         String efektSpowolnienia;
         if (slowEffect) {

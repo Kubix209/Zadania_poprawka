@@ -15,6 +15,11 @@ public class FireSpell extends Spell {
     }
 
     @Override
+    public void cast(String target) {
+        System.out.println("Umiejętność : " + name + " obrażenia od ognia : " + fireDamage + " cel " + target);
+    }
+
+    @Override
     public String toString() {
         return super.toString() + "\n" +
                 "Obrażenia od ognia : " + fireDamage;
