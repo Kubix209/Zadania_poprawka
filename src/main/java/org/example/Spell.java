@@ -14,6 +14,10 @@ public class Spell {
         System.out.println("Zaklęcie zostało rzucone");
     }
 
+    public void cast(String target) {
+        System.out.println("Zaklęcie zostało rzucone");
+    }
+
     @Override
     public String toString() {
         return name + "\n" +

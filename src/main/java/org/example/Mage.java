@@ -11,12 +11,12 @@ public class Mage {
     }
 
     public void castSpell(Spell spell) {
-        System.out.println(name + " rzuca zaklęcie " + spell);
+        spell.cast();
     }
 
     public void castSpell(Spell spell, String target) {
-        System.out.println(name + " rzuca zaklęcie " + spell + "\n" +
-                "W cel : " + target);
+        spell.cast(target);
+
     }
 
     @Override
